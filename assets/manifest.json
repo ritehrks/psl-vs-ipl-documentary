@@ -1,0 +1,119 @@
+{
+  "project": "THE $8.4 MILLION GAMBLE: How PSL Is Raiding the IPL",
+  "repoName": "psl-vs-ipl-documentary",
+  "generatedAt": "2026-12-28",
+  "photos": [
+    {
+      "sceneId": "S01",
+      "filename": "s01_marsh_ipl.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mitchell_Marsh_century_celebration%2C_December_2017.jpg",
+      "attribution": "Source: Dave Morton / Wikimedia Commons (Public domain)",
+      "description": "Mitchell Marsh celebrating a century (2000x1913 px)"
+    },
+    {
+      "sceneId": "S03",
+      "filename": "s03_livingstone.jpg",
+      "url": "https://thepsl.pk/wp-content/uploads/2026/12/liam-livingstone-psl.jpg",
+      "fallbackUrl": "https://images.indianexpress.com/2013/01/liam-livingstone.jpg",
+      "attribution": "Source: The PSL Desk (Dec 2026) / Editorial",
+      "description": "Liam Livingstone Karachi Kings PSL 12 signing coverage"
+    },
+    {
+      "sceneId": "S10",
+      "filename": "s10_gaddafi_stadium.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gaddafi_Stadium_during_PSL_2026.jpg",
+      "fallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Gaddafi_Stadium_at_Night.jpg",
+      "attribution": "Source: PCB / Wikimedia Commons (CC0)",
+      "description": "Wide view of Gaddafi Stadium, Lahore during PSL 2026 (3814x2547 px)"
+    },
+    {
+      "sceneId": "S17",
+      "filename": "s17_broadcast_stadium.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Narendra_Modi_Stadium_view_from_the_gallery.jpg",
+      "attribution": "Source: A Cricket Premi / Wikimedia Commons (CC BY-SA 4.0)",
+      "description": "Wide 16:9 broadcast-style stadium gallery view (3656x2039 px)"
+    },
+    {
+      "sceneId": "S24",
+      "filename": "s24_marsh_portrait.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/2018.01.06.17.51.33-Shaun_%26_Mitch_Marsh.jpg",
+      "attribution": "Source: David Molloy Photography / Wikimedia Commons (CC BY 2.0)",
+      "description": "Mitchell Marsh candid on-field portrait (1800x1800 px)"
+    },
+    {
+      "sceneId": "S30",
+      "filename": "s30_haris_rauf.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/1_02_Haris_Rauf.jpg",
+      "attribution": "Source: Dave Morton / Wikimedia Commons (Public domain)",
+      "description": "Pakistan fast bowler Haris Rauf in action (2417x2344 px)"
+    },
+    {
+      "sceneId": "S36",
+      "filename": "s36_ipl_stadium.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Parth_Jindal_at_JSW_Motors_Launch.jpg",
+      "fallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg",
+      "attribution": "Source: JSW Group Archives / Wikimedia Commons (CC BY 4.0)",
+      "description": "Parth Jindal (Delhi Capitals co-owner) portrait with packed IPL stadium fallback"
+    }
+  ],
+  "videos": [
+    {
+      "sceneId": "S04",
+      "filename": "s04_stars_broll.mp4",
+      "url": "https://www.youtube.com/watch?v=q8Rdrrmh3Yo",
+      "start": "00:15",
+      "end": "00:25",
+      "attribution": "Source: tapmad / YouTube",
+      "description": "David Warner batting highlights from HBL PSL 11 (Apr 2, 2026)"
+    },
+    {
+      "sceneId": "S08",
+      "filename": "s08_pakistan_stadium.mp4",
+      "url": "https://www.youtube.com/watch?v=E5TSJ0X3SHk",
+      "start": "00:12",
+      "end": "00:20",
+      "attribution": "Source: Events & Happenings Sports / YouTube",
+      "description": "Packed night crowd at Gaddafi Stadium Lahore (Oct 31, 2025)"
+    },
+    {
+      "sceneId": "S19",
+      "filename": "s19_auction_broll.mp4",
+      "url": "https://www.youtube.com/watch?v=t4l0Nb1UXio",
+      "start": "00:10",
+      "end": "00:18",
+      "attribution": "Source: Suno Sports / YouTube",
+      "description": "HBL PSL 2026 Players Auction bidding-war hall footage (Feb 11, 2026)"
+    },
+    {
+      "sceneId": "S40",
+      "filename": "s40_night_stadium.mp4",
+      "url": "https://www.youtube.com/watch?v=m6EnaD_d5gs",
+      "start": "00:15",
+      "end": "00:23",
+      "attribution": "Source: Dekhen Meray Sath / YouTube",
+      "description": "Aerial night drone view of renovated National Bank Stadium Karachi under floodlights"
+    }
+  ],
+  "codedEditorialIllustrations": [
+    {
+      "sceneId": "S11",
+      "component": "MuscleVsBubbleSVG",
+      "style": "Transparent-BG animated 2D editorial vector illustration (emerald flexing arm vs translucent amber soap bubble with cricket seam reflection)"
+    },
+    {
+      "sceneId": "S21",
+      "component": "EscrowVaultBagSVG",
+      "style": "Transparent-BG animated 2D editorial vector illustration (brass escrow padlock on leather cricket kit bag with glinting gold coins)"
+    },
+    {
+      "sceneId": "S33",
+      "component": "NocStampCoinSVG",
+      "style": "Transparent-BG animated 2D editorial vector illustration (royal-blue blazer hand slamming NOC stamp beside 10-20% pie-cut gold coin)"
+    },
+    {
+      "sceneId": "S37",
+      "component": "RedFlagPriceTowerSVG",
+      "style": "Transparent-BG animated 2D editorial vector illustration (crimson warning flag beside rising golden auction paddles & arrow)"
+    }
+  ]
+}

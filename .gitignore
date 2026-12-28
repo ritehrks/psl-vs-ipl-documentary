@@ -1,0 +1,7 @@
+node_modules/
+out/
+public/media/
+.audio_work/
+build_audio_and_timeline.py
+.DS_Store
+*.log
